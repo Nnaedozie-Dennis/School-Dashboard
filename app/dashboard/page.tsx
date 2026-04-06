@@ -1,5 +1,6 @@
 "use client";
 import { useAppStore } from "@/lib/store";
+import AnimatedCounter from "@/components/AnimatedCounter";
 import {
   Users,
   BookOpen,
@@ -138,7 +139,7 @@ export default function Dashboard() {
           <div className="flex justify-between items-start">
             <div>
               <p className="text-gray-500 text-sm">Total Users</p>
-              <p className="text-5xl font-semibold mt-3">{totalUsers}</p>
+              <p className="text-4xl md:text-5xl font-semibold mt-3"><AnimatedCounter value={totalUsers} /></p>
             </div>
             <Users className="w-10 h-10 text-blue-600" />
           </div>
@@ -148,7 +149,7 @@ export default function Dashboard() {
           <div className="flex justify-between items-start">
             <div>
               <p className="text-gray-500 text-sm">Total Classes</p>
-              <p className="text-5xl font-semibold mt-3">{totalClasses}</p>
+              <p className="text-4xl md:text-5xl font-semibold mt-3"><AnimatedCounter value={totalClasses} /></p>
             </div>
             <BookOpen className="w-10 h-10 text-emerald-600" />
           </div>
@@ -158,7 +159,7 @@ export default function Dashboard() {
           <div className="flex justify-between items-start">
             <div>
               <p className="text-gray-500 text-sm">Enrollments</p>
-              <p className="text-5xl font-semibold mt-3">{totalEnrollments}</p>
+              <p className="text-4xl md:text-5xl font-semibold mt-3"><AnimatedCounter value={totalEnrollments} /></p>
             </div>
             <UserPlus className="w-10 h-10 text-purple-600" />
           </div>
@@ -168,7 +169,7 @@ export default function Dashboard() {
           <div className="flex justify-between items-start">
             <div>
               <p className="text-gray-500 text-sm">Departments</p>
-              <p className="text-5xl font-semibold mt-3">{totalDepartments}</p>
+              <p className="text-4xl md:text-5xl font-semibold mt-3"><AnimatedCounter value={totalDepartments} /></p>
             </div>
             <Building2 className="w-10 h-10 text-amber-600" />
           </div>
